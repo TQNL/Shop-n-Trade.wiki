@@ -4,7 +4,9 @@ The Shopkeeper role in the **Shop 'n Trade** datapack allows players to create, 
 
 ## Shop Creation and Setup
 
-Shops are automatically created when a player interacts with a sign placed on a chest, barrel, or shulker box. The sign must include the shop owner's name, the quantity of items available, and the pricing details. The item to be sold is determined based on the contents of the shop container, eliminating the need for manual item setup and simplifying the shop creation process. When you walk into the sign, the system automatically detects and sets up the shop based on these details and the container's contents.
+Shops are automatically created when a player interacts with a sign placed on a chest, barrel, or shulker box. The sign must include the shop owner's name, the quantity of items available, and the pricing details. The item to be sold is determined based on the contents of the shop container, eliminating the need for manual item setup and simplifying the shop creation process. 
+
+When you walk into the sign, the system automatically detects and sets up the shop based on these details and the container's contents.
 
 ## Sign format
 | 1 | In-game username | Must be spelled exactly correctly.                                                                                                      |
