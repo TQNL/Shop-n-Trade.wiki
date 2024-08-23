@@ -1,6 +1,8 @@
-Shop 'n Trade is a feature-rich Minecraft datapack designed to streamline and enhance trading and shop management within the game. This datapack empowers players to create, manage, and interact with in-game shops effortlessly, incorporating a range of automation and user-friendly features.
+# **Shopkeeper Guide**
 
-# Shop Creation and Management
+The Shopkeeper role in the **Shop 'n Trade** datapack allows players to create, manage, and maintain in-game shops efficiently. This guide provides detailed information on how to perform key actions, including setting up and managing shops, collecting profits, and handling inventory.
+
+## **Shop Creation and Setup**
 
 Shops are automatically created when a player interacts with a sign placed on a chest, barrel, or shulker box. The sign must include the shop owner's name, the quantity of items available, and the pricing details. The system allows flexibility in the format of these details, automatically detecting and validating the information to ensure a smooth setup. The item to be sold is determined based on the contents of the shop container, eliminating the need for manual item setup and simplifying the shop creation process.
 
@@ -14,19 +16,28 @@ Shops are automatically created when a player interacts with a sign placed on a 
 ### Example:
 ![image](https://github.com/user-attachments/assets/13ad5280-ef1d-412e-9464-d28d0eb053a6)
 
+## **Managing the Shop**
 
-# Enhanced Buying Experience
+Once the shop is set up, the shopkeeper can manage it using a series of clicks on the shop sign. The first click on the shop sign unlocks the shop, allowing the shopkeeper to access and manage the inventory and settings. While the shop is unlocked, if any items in the container are changed, the shop automatically updates to reflect the new items. This feature ensures that the shop’s inventory remains accurate without requiring the shopkeeper to manually update the shop.
 
-Purchasing items is streamlined through a right-click purchase mechanism, where players can buy items by right-clicking the shop sign. If the item being sold contains additional NBT data, such as enchantments or nested items within a shulker box, the system provides a confirmation message with detailed information before completing the transaction. This ensures that items with NBT data are accurately detected and processed, resulting in a reliable and transparent transaction experience.
+The second click on the shop sign allows the shopkeeper to collect profits and any waste items, which are items not intended for sale. This double-click mechanism simplifies the process of managing the shop’s earnings. 
+
+After collecting profits and managing the inventory, the shop can be relocked with a third click on the sign, which secures the shop from unauthorized access. The shop also automatically relocks when the shopkeeper leaves the area, further enhancing security.
+
+## **Shop Maintenance and Notifications**
+
+Maintaining a shop involves regularly restocking items to ensure continuous operation. When the shop is unlocked, the shopkeeper can add new items to the container. If the stocked item in a shop's inventory is changed while the shop is unlocked, the system automatically updates the shop with the new item, ensuring the shop's inventory remains accurate.
+
+If the shop runs out of stock, the buyer is notified. The system alerts the shopkeeper when they are online and not AFK. This notification feature is crucial for keeping the shop operational and ensuring that customers always have access to the items they wish to purchase.
+
+## Automated and Improved Systems
+
+The datapack includes several automated systems designed to reduce manual intervention and improve shop management. Shops are created and updated automatically based on the items in the container, simplifying the process. The system also includes robust algorithms for validating items and stock levels, which automatically flag any invalid entries and put them in waste storage. A strict NBT data check is included in this validation. This ensures that shops operate smoothly and accurately.
+
+# Buying
+
+Purchasing items is streamlined through a right-click purchase mechanism, where players can buy items by right-clicking the shop sign. If the item being sold contains additional NBT data, such as enchantments or nested items within a shulker box, the system provides a confirmation message with detailed information before completing the transaction, or cancelling it when the buyer moves away. This ensures that items with NBT data are accurately detected and processed, resulting in a reliable and transparent transaction experience. The NBT data should be intuitive to read, with a little critical thinking, but again, invalid entries are filtered out.
 
 # Security and Anti-Griefing Measures
 
-To prevent griefing, players near a shop are automatically placed in Adventure mode, which prevents them from breaking or interacting with the shop in unintended ways. If a player becomes trapped due to this feature, they can escape using the `/trigger trapped_in_shop` command. Shops are locked by default to prevent unauthorized access. When a shop owner clicks on their shop sign, the shop unlocks, allowing them to manage the shop. During this time, if the stocked item is changed, the shop automatically updates to reflect the new item. The shop is then relocked either on a subsequent click or when the shop owner leaves the area.
-
-# Profit Collection and Notifications
-
-Shopkeepers can collect their profits by interacting with the shop sign. Profits, along with any waste items (items not intended to be sold), are stored within the shop and can be collected with a double-click. The datapack also includes an alert system that notifies the shopkeeper if a shop runs out of stock. These alerts are delivered when the shopkeeper is online and not AFK, ensuring timely restocking.
-
-# Automated and Improved Systems
-
-The datapack includes several automated systems designed to reduce manual intervention and improve shop management. Shops are created automatically based on the sign’s content and the items in the container, simplifying the process. The system also includes robust algorithms for validating item prices and stock levels, which automatically correct or flag any invalid entries. This ensures that shops operate smoothly and accurately.
+To prevent griefing, players near a shop are automatically placed in Adventure mode, which prevents them from breaking or interacting with the shop in unintended ways. If a player becomes trapped due to this feature, they can escape using the `/trigger trapped_in_shop` command. Shops are locked by default to prevent unauthorized access. When a shop owner clicks on their shop sign, the shop unlocks, allowing them to manage the shop in the ways detailed earlier. 
