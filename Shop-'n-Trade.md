@@ -32,6 +32,9 @@ Maintaining a shop involves regularly restocking items to ensure continuous oper
 
 If the shop runs out of stock, the buyer is notified. The system alerts the shopkeeper when they are online and not AFK. This notification feature is crucial for keeping the shop operational and ensuring that customers always have access to the items they wish to purchase.
 
+The scoreboard `snt_total_profits` stores the total amount of diamonds someone has ever made from their shops. `/trigger view_shop_profit_scores_toggle` toggles being able to view those total profits on the sidebar. 
+If any admin wants to remove this feature: open tick.mcfunction in the 'shop/function' folder in a text editor and remove the 3 lines of code under the header '# trigger view_shop_profit_scores_toggle'; open load.mcfunction and remove 'scoreboard objectives add view_shop_profit_scores_toggle trigger'; uninstall with /function shop:uninstall; and reinstall reload, so your edited version is loaded.
+
 ## Automated and Improved Systems
 
 The datapack includes several automated systems designed to reduce manual intervention and improve shop management. Shops are created and updated automatically based on the items in the container, simplifying the process. The system also includes robust algorithms for validating items and stock levels, which automatically flag any invalid entries and put them in waste storage. A strict NBT data check is included in this validation. This ensures that shops operate smoothly and accurately.
