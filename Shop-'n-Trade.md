@@ -13,7 +13,7 @@ When you walk into the sign, the system automatically detects and sets up the sh
 |---|------------------|-----------------------------------------------------------------------------------------------------------------------------------------|
 | 2 | Amount           | Number of items sold per batch; must strictly be a number on this line.                                                                 |
 | 3 | Item             | The item sold is written on the sign automatically, make sure to have items in the shop first.                                          |
-| 4 | Price            | The format of the price can be pretty loose, line must start with a number and then any letters can come after that. 0 means it's free. |
+| 4 | Price            | Price in diamonds. The format of the price can be pretty loose, line must start with a number and then any letters can come after that. 0 means it's free. |
 
 ### Example:
 ![image](https://github.com/user-attachments/assets/13ad5280-ef1d-412e-9464-d28d0eb053a6)
