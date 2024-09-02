@@ -21,6 +21,7 @@ When you walk into the sign, the system automatically detects and sets up the sh
 ## Managing the Shop
 
 Once the shop is set up, the shopkeeper can manage it using a series of clicks on the shop sign. The first click on the shop sign unlocks the shop, allowing the shopkeeper to access and manage the inventory and settings. While the shop is unlocked, if any items in the container are changed, the shop automatically updates to reflect the new items. This feature ensures that the shop’s inventory remains accurate without requiring the shopkeeper to manually update the shop.
+When the shop is unlocked, a chat message will appear confirming this. Another chat message will appear that, when clicked, will delete the shop and revert the shop container to a normal block.
 
 The second click on the shop sign allows the shopkeeper to collect profits and any waste items, which are items not intended for sale. This double-click mechanism simplifies the process of managing the shop’s earnings. While in this 'shopkeeper mode', you can also destroy the shop.
 
